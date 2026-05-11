@@ -1,0 +1,6 @@
+@AddMember_HostAddress = http://localhost:5070
+
+GET {{AddMember_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
